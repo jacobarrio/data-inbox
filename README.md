@@ -4,6 +4,12 @@
 
 An interactive prototype of automated data entry for small and mid-sized manufacturers. It turns the messy documents a business gets every week (customer POs, supplier invoices, inventory counts, spreadsheet exports) into clean, consistent data and a live dashboard, with no retyping.
 
+## Need a review of your own exports?
+
+I offer a **$250 invoice and purchase order check** for two CSV exports, up to 1,000 combined rows. I return a line-by-line CSV, a review list and match counts within two business days of accepting the files. One revision is included.
+
+[See sample results and request a review](https://invoice-check-jacob-lee.blitheinn256.chatgpt.site/?src=data-inbox). Start with column names or fictional rows. Keep business data out of public issues.
+
 ## What it does
 
 - **Reads mixed documents:** email text, PDFs, Excel workbooks (every sheet), CSV and pasted text.
